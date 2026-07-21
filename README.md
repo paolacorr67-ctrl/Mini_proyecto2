@@ -177,7 +177,7 @@ minikube stop
 # O eliminar el cluster completamente
 minikube delete
 ```
----
+
 
 # Equipo
 
