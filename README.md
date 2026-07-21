@@ -177,3 +177,20 @@ minikube stop
 # O eliminar el cluster completamente
 minikube delete
 ```
+---
+
+# Equipo
+
+Este proyecto fue desarrollado por:
+
+- Natalia Alvarado — [GitHub](https://github.com/paolacorr67-ctrl)
+
+- Camilo Mujica — [GitHub](https://github.com/camilo0709)
+
+- Sergio Rada — [GitHub](https://github.com/s3rgiorafael2018-create)
+
+- Carlos Romero — [GitHub](https://github.com/romeromendozacarlosisaac-pixel)
+
+---
+
+
