@@ -3,7 +3,7 @@
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/romeromendozacarlosisaac-pixel/Miniproyecto-2
+git clone https://github.com/paolacorr67-ctrl/Mini_proyecto2
 cd Miniproyecto-2
 ```
 
