@@ -1,4 +1,4 @@
-#etapa 4
+
 ##  Instalación y ejecución local
 ### 1. Clonar el repositorio
 
